@@ -8,6 +8,12 @@ Send raw HTTP requests over TCP or TLS.
 
 htreq is a command-line tool for testing HTTP APIs with complete control over the request. What you write is exactly what gets sent over the wire - no abstraction, no magic.
 
+## Demo
+
+[![asciicast](https://asciinema.org/a/YOUR_CAST_ID.svg)](https://asciinema.org/a/YOUR_CAST_ID)
+
+*Quick demo showing basic usage, HTTP/2, and WebSocket support.*
+
 ## Features
 
 - HTTP/1.1 with chunked encoding
